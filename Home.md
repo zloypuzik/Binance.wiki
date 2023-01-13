@@ -32,11 +32,15 @@ dd = Decimal(f_minqty_size_down(test3, stepSize_g_MATICBNB))
 Проверяем, что если 'test3' после округления уменьшился, то увеличиваем его на 1 шаг 'stepSize'
 ```python3
 while dd < test3:
-    test3 = (f_minqty_size_up(test3, stepSize_g_MATICBNB))
+    dd = (f_minqty_size_up(dd, stepSize_g_MATICBNB))
+test3 = dd
 ```
 Далее необходимо вычеслить, сколько необходимо 'BNB' для покупки 'MATIC'
-
-
+```python3
+quantity_pair_b_raschet = Decimal(test3) * Decimal(price_asks_g_MATICBNB)
+test2 = quantity_pair_b_raschet
+```
+test2 = количество 'BNB' необходимое для покупки 'test3'
 <section class="someclass">
 
 ### Пример Маркдауна внутри HTML
