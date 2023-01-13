@@ -1,2 +1,2 @@
-# Пасчет StepSize
-ghjghjghjg
+# Расчет StepSize
+## Покупка -> Покупка -> Продажа
